@@ -1,0 +1,13 @@
+{
+  "name": "magnus-recreation",
+  "version": "1.0.0",
+  "description": "Full-stack recreation of the JALA Technologies Magnus web application",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "db:init": "npm --prefix backend run db:init"
+  }
+}
